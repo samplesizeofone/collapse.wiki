@@ -1,1 +1,1 @@
-[[Crease pattern format|Crease pattern format]]
+[[Crease pattern format|Crease-pattern-format]]
