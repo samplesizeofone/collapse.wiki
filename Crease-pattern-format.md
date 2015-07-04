@@ -37,4 +37,6 @@
 ```
 
 #### Naming
+```
 “(child name)-(child name)-…-(point name)” -> “{x, y, z}”
+```
