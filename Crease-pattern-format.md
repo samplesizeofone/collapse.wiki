@@ -23,20 +23,3 @@
 	…
 }
 ```
-
-#### Fractals
-```
-{
-	childName -> {
-		“scale” -> scale,
-		“origin” -> origin,
-		“parent” -> parentName
-	},
-	…
-}
-```
-
-#### Naming
-```
-“(child name)-(child name)-…-(point name)” -> “{x, y, z}”
-```
